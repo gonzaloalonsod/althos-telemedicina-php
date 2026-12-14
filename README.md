@@ -187,3 +187,14 @@ $client = new TelemedicineClient(
     transport: $customTransport,
 );
 ```
+
+## Scripts de calidad
+
+Atajos en `scripts/` (llaman a los scripts de Composer; misma idea que farma):
+
+| Script | Uso |
+|--------|-----|
+| `sh scripts/sh-php-cs-fixer.sh` | PHP CS Fixer dry-run (`composer cs`) |
+| `sh scripts/sh-phpstan.sh` | PHPStan (`composer stan`) |
+| `sh scripts/sh-test.sh` | PHPUnit (`composer test`) |
+| `sh scripts/sh-ci-checks.sh` | `composer validate` + `composer check` (paridad CI) |
